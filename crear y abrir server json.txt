@@ -1,0 +1,22 @@
+$npm install -g json-server
+
+$ npx json-server --watch <name>.json --port 3000
+
+    Watching terrabusi.json...
+
+♡( ◡‿◡ )
+
+Index:
+http://localhost:3000/
+
+Static files:
+Serving ./public directory if it exists
+
+Endpoints:
+http://localhost:3000/empresa
+http://localhost:3000/ciudad_origen
+http://localhost:3000/direccion
+http://localhost:3000/correo
+http://localhost:3000/telefono
+http://localhost:3000/inauguracion
+http://localhost:3000/productos
